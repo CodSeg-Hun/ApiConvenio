@@ -1,0 +1,95 @@
+﻿using ApiConvenio.Modelo;
+using ApiConvenio.Repositorio.IRepositorio;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.Logging;
+using Microsoft.IdentityModel.Tokens;
+using System.IdentityModel.Tokens.Jwt;
+using System.Security.Claims;
+using System.Text;
+using System.Threading.Tasks;
+using System;
+
+using ApiConvenio.Repositorio.IRepositorio;
+using ApiConvenio.DTO;
+
+namespace ApiConvenio.Controllers
+{
+
+    [ApiController]
+    [Route("Login")]
+    public class LoginController : ControllerBase
+    {
+        private readonly IConfiguration configuration;
+        private readonly ILogger<LoginController> log;
+        private readonly IUsuariosEnMemoria repositorio;
+       //private readonly RoleManager<IdentityRole> _roleManager;
+        public LoginController(IConfiguration configuration, ILogger<LoginController> l, IUsuariosEnMemoria r)
+        {
+            this.configuration = configuration;
+            this.log = l;
+            this.repositorio = r;
+            //_roleManager = roleManager;
+        }
+
+
+        [HttpPost]
+        [AllowAnonymous]
+        public async Task<ActionResult<UsuarioDTO>> Login(LoginAPI usuarioLogin)
+        {
+            UsuarioAPI Usuario = null;
+            Usuario = await AutenticarUsuarioAsync(usuarioLogin);
+            if (Usuario == null)
+            {
+                throw new Exception("Credenciales no válidas");
+            }
+             else
+            {
+                //Usuario = await AutenticarUsuarioAsync(usuarioLogin);
+                Usuario = GenerarTokenJWT(Usuario);
+            }
+            return Usuario.convertirDTO();
+        }
+
+
+        private async Task<UsuarioAPI> AutenticarUsuarioAsync(LoginAPI usuarioLogin)
+        {
+            UsuarioAPI usuarioAPI = await repositorio.DameUsuario(usuarioLogin);
+            return usuarioAPI;
+        }
+
+
+        private UsuarioAPI GenerarTokenJWT(UsuarioAPI usuarioInfo)
+        {
+            // Cabecera
+            var _symmetricSecurityKey = new SymmetricSecurityKey(
+                    Encoding.UTF8.GetBytes(configuration["JWT:ClaveSecreta"]));
+            var _signingCredentials = new SigningCredentials(
+                    _symmetricSecurityKey, SecurityAlgorithms.HmacSha256);
+            var _Header = new JwtHeader(_signingCredentials);
+            // Claims
+            var _Claims = new[] {
+                new Claim("usuario", usuarioInfo.Usuario),
+                new Claim("TipoCuenta", usuarioInfo.TipoCuenta),
+                new Claim(JwtRegisteredClaimNames.FamilyName, usuarioInfo.Usuario),
+            };
+            //Payload
+            var _Payload = new JwtPayload(
+                    issuer: configuration["JWT:Issuer"],
+                    audience: configuration["JWT:Audience"],
+                    claims: _Claims,
+                    notBefore: DateTime.UtcNow,
+                     expires: DateTime.UtcNow.AddHours(1));
+            // Token
+            var _Token = new JwtSecurityToken(
+                    _Header,
+                    _Payload  );
+            usuarioInfo.Token = new JwtSecurityTokenHandler().WriteToken(_Token);
+            return usuarioInfo;
+        }
+
+
+    }
+}

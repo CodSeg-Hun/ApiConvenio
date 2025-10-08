@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|c:\\desarrollo\\web\\api-rest\\apiconvenio\\apiconvenio\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|solutionrelative:apiconvenio\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|c:\\desarrollo\\web\\api-rest\\apiconvenio\\apiconvenio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|solutionrelative:apiconvenio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|c:\\desarrollo\\web\\api-rest\\apiconvenio\\apiconvenio\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|solutionrelative:apiconvenio\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|c:\\desarrollo\\web\\api-rest\\apiconvenio\\apiconvenio\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|solutionrelative:apiconvenio\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|c:\\desarrollo\\web\\api-rest\\apiconvenio\\apiconvenio\\dto\\activarunidaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|solutionrelative:apiconvenio\\dto\\activarunidaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|c:\\desarrollo\\web\\api-rest\\apiconvenio\\apiconvenio\\repositorio\\consultarsqlserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|solutionrelative:apiconvenio\\repositorio\\consultarsqlserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|c:\\desarrollo\\web\\api-rest\\apiconvenio\\apiconvenio\\clases\\procesos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|solutionrelative:apiconvenio\\clases\\procesos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|c:\\desarrollo\\web\\api-rest\\apiconvenio\\apiconvenio\\controllers\\conveniocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|solutionrelative:apiconvenio\\controllers\\conveniocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|c:\\desarrollo\\web\\api-rest\\apiconvenio\\apiconvenio\\dto\\lecturadatosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|solutionrelative:apiconvenio\\dto\\lecturadatosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|c:\\desarrollo\\web\\api-rest\\apiconvenio\\apiconvenio\\clases\\convertjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8043544-3BFE-462F-9002-EC4B855F5AF8}|ApiConvenio\\ApiConvenio.csproj|solutionrelative:apiconvenio\\clases\\convertjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConvenioController.cs",
+              "DocumentMoniker": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Controllers\\ConvenioController.cs",
+              "RelativeDocumentMoniker": "ApiConvenio\\Controllers\\ConvenioController.cs",
+              "ToolTip": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Controllers\\ConvenioController.cs",
+              "RelativeToolTip": "ApiConvenio\\Controllers\\ConvenioController.cs",
+              "ViewState": "AgIAADoIAAAAAAAAAAAAADsIAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-28T16:50:05.309Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{99b8fa2f-ab90-4f57-9c32-949f146f1914}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Program.cs",
+              "RelativeDocumentMoniker": "ApiConvenio\\Program.cs",
+              "ToolTip": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Program.cs",
+              "RelativeToolTip": "ApiConvenio\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T21:26:30.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Startup.cs",
+              "RelativeDocumentMoniker": "ApiConvenio\\Startup.cs",
+              "ToolTip": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Startup.cs",
+              "RelativeToolTip": "ApiConvenio\\Startup.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAAKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:31:25.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ApiConvenio\\appsettings.Development.json",
+              "ToolTip": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\appsettings.Development.json",
+              "RelativeToolTip": "ApiConvenio\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T21:21:08.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ActivarUnidadDTO.cs",
+              "DocumentMoniker": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\DTO\\ActivarUnidadDTO.cs",
+              "RelativeDocumentMoniker": "ApiConvenio\\DTO\\ActivarUnidadDTO.cs",
+              "ToolTip": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\DTO\\ActivarUnidadDTO.cs",
+              "RelativeToolTip": "ApiConvenio\\DTO\\ActivarUnidadDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:31:46.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Procesos.cs",
+              "DocumentMoniker": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Clases\\Procesos.cs",
+              "RelativeDocumentMoniker": "ApiConvenio\\Clases\\Procesos.cs",
+              "ToolTip": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Clases\\Procesos.cs",
+              "RelativeToolTip": "ApiConvenio\\Clases\\Procesos.cs",
+              "ViewState": "AgIAAAMGAAAAAAAAAAAAABYGAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:52:08.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConsultarSQLServer.cs",
+              "DocumentMoniker": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Repositorio\\ConsultarSQLServer.cs",
+              "RelativeDocumentMoniker": "ApiConvenio\\Repositorio\\ConsultarSQLServer.cs",
+              "ToolTip": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Repositorio\\ConsultarSQLServer.cs",
+              "RelativeToolTip": "ApiConvenio\\Repositorio\\ConsultarSQLServer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAIYGAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T21:40:41.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LecturaDatosDTO.cs",
+              "DocumentMoniker": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\DTO\\LecturaDatosDTO.cs",
+              "RelativeDocumentMoniker": "ApiConvenio\\DTO\\LecturaDatosDTO.cs",
+              "ToolTip": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\DTO\\LecturaDatosDTO.cs",
+              "RelativeToolTip": "ApiConvenio\\DTO\\LecturaDatosDTO.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAFMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:10:00.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConvertJson.cs",
+              "DocumentMoniker": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Clases\\ConvertJson.cs",
+              "RelativeDocumentMoniker": "ApiConvenio\\Clases\\ConvertJson.cs",
+              "ToolTip": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\Clases\\ConvertJson.cs",
+              "RelativeToolTip": "ApiConvenio\\Clases\\ConvertJson.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T19:20:25.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiConvenio\\appsettings.json",
+              "ToolTip": "C:\\desarrollo\\web\\Api-Rest\\ApiConvenio\\ApiConvenio\\appsettings.json",
+              "RelativeToolTip": "ApiConvenio\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-03T15:10:55.001Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
